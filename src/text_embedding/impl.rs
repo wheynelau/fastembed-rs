@@ -193,6 +193,8 @@ impl TextEmbedding {
             EmbeddingModel::JinaEmbeddingsV2BaseCode => Some(Pooling::Mean),
 
             EmbeddingModel::EmbeddingGemma300M => Some(Pooling::Mean),
+
+            EmbeddingModel::BGEM3 => Some(Pooling::Cls),
         }
     }
 
